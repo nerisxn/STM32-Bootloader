@@ -396,8 +396,7 @@ renode run.resc
 ## Testing
 The project was tested using:
 
-- gdb-multiarch 
-- GDB
+- gdb-multiarch/GDB
 - Renode
 - a host-side UART test
 - direct inspection of STM32 peripheral registers
